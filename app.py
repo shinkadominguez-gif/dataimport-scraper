@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 
 st.title('teclados gamers')
-df = pd.read_csv('D:\\webscraping\\dataimport_scraper\\teclados_gamers.csv', sep=';')
+df = pd.read_csv('teclados_gamers.csv', sep=';')
 st.write('tabla de datos extraidas: ')
 st.dataframe(df)
 
